@@ -730,5 +730,10 @@
     "package_name": "com.zen.application",
     "public_issue_url": "https://github.com/AdguardTeam/CompatibilityIssues/issues/9",
     "comment": "Banking apps"
+  },
+  {
+    "package_name": "com.dena.a12026418",
+    "public_issue_url": "https://github.com/AdguardTeam/AdguardForAndroid/issues/6307",
+    "comment": "Other apps"
   }
 ]
