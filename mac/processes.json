@@ -777,5 +777,19 @@
       "Search",
       "com.apple.WebKit.Networking"
     ]
+  },
+  {
+    "bundleId": "org.ladybird.Ladybird",
+    "name": "Ladybird",
+    "enabled": true,
+    "filteringBundleIds": [
+      "org.ladybird.Ladybird"
+    ],
+    "filteringProcessNames": [
+      "ladybird",
+      "ladybird-net",
+      "ladybird-render",
+      "ladybird-webrtc"
+    ]
   }
 ]
