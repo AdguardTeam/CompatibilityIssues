@@ -70,7 +70,7 @@
         "bundleId" : "company.thebrowser.dia",
         "kind" : "chrome",
         "profilesFolder" : "Dia/User Data/",
-        "nativeMessaging" : "Dia/User Data/NativeMessagingHosts"
+        "nativeMessaging" : "Google/Chrome/NativeMessagingHosts"
     },
     {
         "bundleId" : "com.google.Chrome",
